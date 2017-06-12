@@ -10,8 +10,9 @@ Welcome to the micro-service-architecture-vuejs wiki!
 
 # Installation
 
-1. Database services
-    1. Mysql database installation and set the connection information to WebConfig.java (You don't need to run any DDLs after installing database instance. JPA will automatically creates the tables from the domain class definitions and the JPA settings - PersistenceUnitProperties.CREATE_OR_EXTEND)
+## Database services
+
+1. Mysql database installation and set the connection information to WebConfig.java (You don't need to run any DDLs after installing database instance. JPA will automatically creates the tables from the domain class definitions and the JPA settings - PersistenceUnitProperties.CREATE_OR_EXTEND)
 
 ```
    @Bean
@@ -32,7 +33,7 @@ Welcome to the micro-service-architecture-vuejs wiki!
 
 ```
 
-    1. Couchbase server (for metadata management) installation and configuration to WebConfig.java
+1. Couchbase server (for metadata management) installation and configuration to WebConfig.java
 
 ```
     public Storage storage() {
@@ -44,7 +45,7 @@ Welcome to the micro-service-architecture-vuejs wiki!
     }
 ```
 
-1. Back-end service
+## Back-end service
 Build and run the Spring-boot application with maven:
 ```
 mvnw spring-boot:run
@@ -56,7 +57,7 @@ mvn spring-boot:run
 
 and Check the service is properly running on by visiting these url with browser:
 
-    1. Full introductory REST service:
+1. Full introductory REST service:
 In, Hateoas REST design style, the services are self-descriptive, so, you can get some urls of the service exposes.
 ```
 localhost:8080
@@ -77,8 +78,8 @@ localhost:8080
   }
 }
 ```
-    1. Check the Product REST(hateoas) service: Listing all of the product:
 
+1. Check the Product REST(hateoas) service: Listing all of the product:
 ```
 localhost:8080/product
 ==>
@@ -210,7 +211,8 @@ localhost:8080/product
   }
 }
 ```
-    1. Metadata Service:  Get the class definition of requested class name in JSON
+
+1. Metadata Service:  Get the class definition of requested class name in JSON
 ```
 localhost:8080/metadata?className=com.moornmo.ltms.Product
 ===>
