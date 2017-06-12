@@ -231,8 +231,10 @@ cd /Users/uengine/Downloads/msavuejs/src/main/resources/static
 
 ## object-grid
 
-- Usage
+### Usage
 ```
+<div id="app">
+
     <object-grid ref="grid"
             :java="java"
             :filter-key="searchQuery"
@@ -242,7 +244,40 @@ cd /Users/uengine/Downloads/msavuejs/src/main/resources/static
     >
     </object-grid>
 
+</div>
+
+<script>
+
+    var app = new Vue({
+        el: '#app',
+        data: {
+            searchQuery: '',
+            java: "com.moornmo.ltms.Product",
+            data:
+                { curRestNum: 1,  optiNum: 1, props:[]},
+            columnChanger: function(columns){
+                columns.push({
+                    displayName: '코드',
+                    name: 'code',
+                    computed: function(item){
+                        return item.prodNumber + "-" + item.prodName + "-" + item.prodStandard;
+                    }
+                })
+            }
+        }
+    })
+
+
+</script>
+
 ```
 
-- Options
+### Options
+ - java: Java class name that is the domain class. The field definitions of the java class will be the grid's column
+ - column-changer:  A callback function to be invoked when the column list has been extracted from the metadata server. In application, you may add, delete or change columns for the application-specific requirements.
+ - options:  option key-value when to render this component: keys are: 'toolbar', 'pagination', 'sorting', 'editable' 
+
+### How it implemented
+
+- 
 
