@@ -226,3 +226,23 @@ locate your current directory to the static content root:
 cd /Users/uengine/Downloads/msavuejs/src/main/resources/static
 
 ```
+
+# UI Components
+
+## object-grid
+
+- Usage
+```
+    <object-grid ref="grid"
+            :java="java"
+            :filter-key="searchQuery"
+            :column-changer="columnChanger"
+            :online = "true"
+            :data = "[]"
+    >
+    </object-grid>
+
+```
+
+- Options
+
