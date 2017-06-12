@@ -29,6 +29,7 @@ Welcome to the micro-service-architecture-vuejs wiki!
             throw new RuntimeException(e);
         }
     }
+
 ```
 
     1. Couchbase server (for metadata management) installation and configuration to WebConfig.java
