@@ -11,7 +11,7 @@ Welcome to the micro-service-architecture-vuejs wiki!
 # Installation
 
 1. Database services
-    1. Mysql database installation and set the connection information to WebConfig.java
+    1. Mysql database installation and set the connection information to WebConfig.java (You don't need to run any DDLs after installing database instance. JPA will automatically creates the tables from the domain class definitions and the JPA settings - PersistenceUnitProperties.CREATE_OR_EXTEND)
 
 ```
    @Bean
