@@ -75,9 +75,11 @@ localhost:8080
 }
 ```
     1. Check the Product REST(hateoas) service: Listing all of the product:
+
+```
 localhost:8080/product
 ==>
-```
+
 {
   "_embedded" : {
     "product" : [ {
