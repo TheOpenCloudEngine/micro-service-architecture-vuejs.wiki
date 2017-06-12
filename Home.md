@@ -12,6 +12,7 @@ Welcome to the micro-service-architecture-vuejs wiki!
 
 1. Database services
     1. Mysql database installation and set the connection information to WebConfig.java
+
 ```
    @Bean
     public DataSource dataSource() {
@@ -31,6 +32,7 @@ Welcome to the micro-service-architecture-vuejs wiki!
 ```
 
     1. Couchbase server (for metadata management) installation and configuration to WebConfig.java
+
 ```
     public Storage storage() {
         CouchbaseStorage storage = new CouchbaseStorage();
