@@ -32,6 +32,39 @@ or you can add javascript at the bottom of script, in order to change the messag
 
 ```
 
+and you can extend data model:
+```
+<script src="https://unpkg.com/vue"></script>
+
+<div id="app">
+    {{ message }}
+    <br>
+    like {{like}}
+</div>
+
+<script>
+    var app = new Vue({
+        el: '#app',
+        data: {
+            message: 'Hello, Vue!',
+            like: 0
+        }
+    })
+
+    setInterval(
+
+      function(){
+        app.like++;
+      },
+
+      1000
+    );
+</script>
+
+
+```
+
+
 # Very first example with VueJS + Material
 
 Just paste these source code with any file name, and just run them in any browser.
