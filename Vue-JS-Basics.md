@@ -65,6 +65,7 @@ and you can extend data model:
 ```
 
 # Incorporating Components
+Not mixing javascript and styles anymore. Just call your tag name.
 
 ```
 <script src="https://unpkg.com/vue"></script>
