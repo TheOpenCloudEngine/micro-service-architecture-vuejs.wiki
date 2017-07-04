@@ -1,3 +1,37 @@
+# Very very first example
+Just paste these source code with any file name, and just run them in any browser.
+
+```
+<script src="https://unpkg.com/vue"></script>
+
+<div id="app">
+    {{ message }}
+</div>
+
+<script>
+    var app = new Vue({
+        el: '#app',
+        data: {
+        message: 'Hello, Vue!'
+        }
+    })
+</script>
+
+```
+
+and just change the value of the instance 'app.message' in your javascript console, then the user interface may respond to your change:
+```
+ app.message = 'Hello, Metaworks!';
+```
+
+or you can add javascript at the bottom of script, in order to change the message automatically:
+
+```
+      setInterval(
+            function(){app.message = app.message + "  +1  ";}, 1000);
+
+```
+
 # Very first example with VueJS + Material
 
 Just paste these source code with any file name, and just run them in any browser.
